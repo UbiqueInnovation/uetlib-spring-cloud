@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Unreleased
+
+- Feign: send `LocalDate`, `LocalTime`, `LocalDateTime`, `OffsetTime`, `OffsetDateTime`, `ZonedDateTime` and `Instant`
+  request parameters as ISO-8601 instead of a locale dependent format.
+
 ## 3.1.0
 
 - `uetlib-parent` updated to
